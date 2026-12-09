@@ -4,7 +4,7 @@ OBS Studio 向けの、画面のモザイクがだんだん粗くなって次の
 
 A simple scene transition plugin for OBS Studio: the picture breaks up into ever coarser mosaic blocks, switches to the next scene, and then sharpens back.
 
-[配信プラグイン倉庫くん](https://soko-kun.allegromoltov.jp/plugins/allegromoltov/simple-mosaic-transition) にも掲載しています。 / Also listed on [Plugin Soko-kun](https://soko-kun.allegromoltov.jp/plugins/allegromoltov/simple-mosaic-transition?lang=en).
+[配信プラグイン倉庫くん](https://soko-kun.a11v.dev/plugins/allegromoltov/simple-mosaic-transition) にも掲載しています。 / Also listed on [Plugin Soko-kun](https://soko-kun.a11v.dev/plugins/allegromoltov/simple-mosaic-transition?lang=en).
 
 ## Features / 機能
 
