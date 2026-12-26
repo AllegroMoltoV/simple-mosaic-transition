@@ -1,5 +1,7 @@
 # シンプルモザイクトランジション / Simple Mosaic Transition
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/simple-mosaic-transition)
+
 OBS Studio 向けの、画面のモザイクがだんだん粗くなって次のシーンへ切り替わる、シンプルなシーントランジションのプラグインです。
 
 A simple scene transition plugin for OBS Studio: the picture breaks up into ever coarser mosaic blocks, switches to the next scene, and then sharpens back.
@@ -194,3 +196,11 @@ AllegroMoltoV - https://www.allegromoltov.jp
 ### v1.0.0 (2026-11-15)
 
 - 最初の公開版です。
+
+---
+
+<img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-light.svg#gh-light-mode-only" alt="a11v lab" width="120"><img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-dark.svg#gh-dark-mode-only" alt="a11v lab" width="120">
+
+by [a11v lab](https://a11v.dev/simple-mosaic-transition).
+
+a11v lab のロゴは、このリポジトリのライセンスの対象外です。 / The a11v lab logo is not covered by this repository's license.
